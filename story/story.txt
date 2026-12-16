@@ -18,19 +18,19 @@ I figured that out early. The rest of the time I spent investigating the
 question: if the education system is crushing some kids' potential, how
 do we optimize every kid's natural potential?
 
-I've had the opportunity to set up experiential learning environments in
-34 different types of organizations and facilities.
-
-Kindergartens, high schools, community centers, science centers,
-warehouses, outdoor parks, music festivals, homeschooling groups, maker
-spaces, libraries and private homes are some of them.
-
 After iterating 11 different prototype facilities, between 2 different
 countries, the system that remains is very different from the education
 system. In fact it might be the exact opposite at this point.
 
 Some of the facilities were complete failures and others felt like magic
 land. Some kids will actually yell out loud “I love this place”.
+
+I've had the opportunity to set up experiential learning environments in
+34 different types of organizations and facilities.
+
+Kindergartens, high schools, community centers, science centers,
+warehouses, outdoor parks, music festivals, homeschooling groups, maker
+spaces, libraries and private homes are some of them.
 
 I call the work TMaxRD: research and development into maximizing talent
 in kids.
